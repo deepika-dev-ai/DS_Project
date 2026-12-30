@@ -1,0 +1,10 @@
+Model,Best_CV_Macro_F1,Best_Parameters
+Logistic Regression,0.7043257579437487,"{""classifier__solver"": ""lbfgs"", ""classifier__C"": 10.0}"
+Decision Tree,0.6756780047200357,"{""classifier__min_samples_split"": 5, ""classifier__min_samples_leaf"": 2, ""classifier__max_depth"": 5}"
+Random Forest,0.7190044717151951,"{""classifier__min_samples_split"": 10, ""classifier__min_samples_leaf"": 4, ""classifier__max_features"": ""sqrt"", ""classifier__max_depth"": 30}"
+Extra Trees,0.7142902054505392,"{""classifier__min_samples_split"": 5, ""classifier__min_samples_leaf"": 2, ""classifier__max_features"": ""sqrt"", ""classifier__max_depth"": null}"
+SVM,0.6968537730203928,"{""classifier__kernel"": ""rbf"", ""classifier__gamma"": ""scale"", ""classifier__C"": 5}"
+KNN,0.6314682655473792,"{""classifier__weights"": ""uniform"", ""classifier__p"": 1, ""classifier__n_neighbors"": 7}"
+Gradient Boosting,0.7035518819144404,"{""classifier__n_estimators"": 200, ""classifier__max_depth"": 3, ""classifier__learning_rate"": 0.1}"
+Hist Gradient Boosting,0.7091600165397977,"{""classifier__max_leaf_nodes"": 31, ""classifier__max_iter"": 200, ""classifier__learning_rate"": 0.1, ""classifier__l2_regularization"": 0.0}"
+XGBoost,0.7134731960567804,"{""classifier__subsample"": 1.0, ""classifier__max_depth"": 3, ""classifier__learning_rate"": 0.1, ""classifier__colsample_bytree"": 0.8}"

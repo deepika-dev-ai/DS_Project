@@ -1,0 +1,34 @@
+{
+    "dataset": "UCI Predict Students' Dropout and Academic Success (ID 697)",
+    "records_after_cleaning": 4424,
+    "number_of_features": 36,
+    "classes": [
+        "Dropout",
+        "Enrolled",
+        "Graduate"
+    ],
+    "train_test_split": {
+        "test_size": 0.2,
+        "random_state": 42,
+        "stratified": true
+    },
+    "cross_validation": {
+        "type": "StratifiedKFold",
+        "folds": 5,
+        "random_state": 42
+    },
+    "primary_selection_metric": "Cross-validation Macro-F1 (training set)",
+    "selected_model": "Random Forest",
+    "selected_model_test_metrics": {
+        "Model": "Random Forest",
+        "Accuracy": 0.7412429378531074,
+        "Balanced_Accuracy": 0.7099250835748624,
+        "Macro_Precision": 0.7081638412830227,
+        "Macro_Recall": 0.7099250835748624,
+        "Macro_F1": 0.7009951909863595,
+        "Weighted_F1": 0.7506359748986594,
+        "Macro_ROC_AUC_OVR": 0.8882986900903752,
+        "CV_Best_Macro_F1": 0.7190044717151951
+    },
+    "note": "If semester performance variables are included, this is not an enrolment-time prediction model. Interpret prediction timing according to feature availability."
+}
